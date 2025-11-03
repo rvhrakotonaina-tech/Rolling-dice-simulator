@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎲 Dice Rolling Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎲 Dice Rolling Simulator</h1>
+        
+        <div class="dice-container">
+            <div class="dice" id="dice1">
+                <div class="dot"></div>
+            </div>
+            <div class="dice" id="dice2">
+                <div class="dot"></div>
+            </div>
+        </div>
+
+        <div class="total" id="total">Total: 0</div>
+        
+        <button id="rollButton" class="roll-button">
+            <i class="fas fa-dice"></i> Roll Dice
+        </button>
+
+        <div class="history">
+            <h2>Roll History</h2>
+            <div id="historyList" class="history-list">
+                <!-- Roll history will be added here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
